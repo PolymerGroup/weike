@@ -292,6 +292,32 @@
     });
   });
 
+  /* Product quantity selector: keep the WhatsApp, email and copy summaries in sync. */
+  qsa(".lot-file").forEach(function (card) {
+    var select = qs("[data-lot-qty]", card);
+    if (!select) return;
+    var links = qsa(".lot-actions a[href]", card);
+    var copyButton = qs(".lot-actions [data-copy]", card);
+    function updateQuantity() {
+      var qty = parseInt(select.value, 10) || 1;
+      var label = qty + " pack" + (qty === 1 ? "" : "s");
+      links.forEach(function (link) {
+        var href = link.getAttribute("href") || "";
+        if (href.indexOf("Quantity%3A") === -1) return;
+        href = href.replace(/(Quantity%3A%20).*?(%0A)/, "$1" + encodeURIComponent(label) + "$2");
+        link.setAttribute("href", href);
+      });
+      if (copyButton) {
+        var text = copyButton.getAttribute("data-copy") || "";
+        text = text.replace(/Quantity:[^\n]*\n/, "Quantity: " + label + "\n");
+        copyButton.setAttribute("data-copy", text);
+      }
+      select.setAttribute("data-selected-label", label);
+    }
+    select.addEventListener("change", updateQuantity);
+    updateQuantity();
+  });
+
   /* Dynamic WhatsApp links on any page (tools can update data-wa-global). */
   window.WeikeUI = {
     toast: toast,

@@ -692,6 +692,9 @@ code, .mono { font-family: var(--font-mono); font-size: .84em; }
 .lot-meta dd { margin: 0; color: var(--ink-2); font-family: var(--font-mono); font-size: 7px; text-align: right; }
 .lot-actions { display: grid; gap: 5px; }
 .lot-actions .btn { justify-content: flex-start; }
+.lot-qty { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 9px 0 0; padding: 8px 0; border-top: 1px solid var(--line); }
+.lot-qty span { color: var(--muted); font-family: var(--font-mono); font-size: 7px; letter-spacing: .07em; text-transform: uppercase; }
+.lot-qty select { width: 92px; min-height: 28px; border: 1px solid var(--line-dark); background: var(--surface); color: var(--ink); font-family: var(--font-mono); font-size: 9px; padding: 3px 5px; }
 .lot-note { margin: 11px 0 0; color: var(--muted); font-size: 7px; line-height: 1.5; }
 .sheet-nav { display: flex; flex-direction: column; margin-top: 17px; border-top: 1px solid var(--ink); }
 .sheet-nav a { display: grid; grid-template-columns: 24px 1fr; gap: 8px; padding: 7px 0; border-bottom: 1px solid var(--line); color: var(--ink-2); font-family: var(--font-mono); font-size: 8px; text-decoration: none; }
