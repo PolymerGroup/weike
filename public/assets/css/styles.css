@@ -1043,6 +1043,9 @@ kbd { font-family: var(--font-mono); }
   .record-layout { grid-template-columns: 1fr; gap: 26px; }
   .record-rail { position: static; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; align-items: start; }
   .lot-file { grid-row: span 2; }
+  .lot-actions { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; }
+  .lot-actions .btn { justify-content: center; padding-inline: 4px; font-size: 7px; gap: 4px; }
+  .lot-actions .btn svg { width: 12px; height: 12px; }
   .sheet-nav { margin-top: 0; }
   .rail-note { margin: 0; }
   .select-grid { grid-template-columns: 1fr 1fr; }
@@ -1167,6 +1170,9 @@ kbd { font-family: var(--font-mono); }
   .record-card__foot > span:last-child { display: block; margin-top: 7px; text-align: left; }
   .record-rail { grid-template-columns: 1fr; }
   .lot-file { order: 0; width: 100%; }
+  .lot-actions { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; }
+  .lot-actions .btn { justify-content: center; padding-inline: 4px; font-size: 7px; gap: 4px; }
+  .lot-actions .btn svg { width: 12px; height: 12px; }
   .sheet-nav { order: 1; display: flex; flex-wrap: wrap; gap: 0 14px; border-top: 1px solid var(--ink); margin-top: 0; padding-top: 4px; }
   .sheet-nav a { grid-template-columns: 18px 1fr; padding: 6px 0; border-bottom: 0; }
   .rail-note { order: 2; margin-top: 0; }
