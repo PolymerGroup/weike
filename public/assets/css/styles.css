@@ -1005,7 +1005,7 @@ kbd { font-family: var(--font-mono); }
   .header-tools { margin-left: auto; }
   .mobile-index { display: none; }
   .mobile-index.is-open { display: flex; }
-  .compliance-strip__right span { display: none; }
+  .compliance-strip__right { display: none; }
   .hero-grid { grid-template-columns: 1fr; gap: 28px; padding-top: 38px; }
   .hero-side { border-left: 0; border-top: 1px solid var(--line-dark); padding: 16px 0 0; }
   .family-mini-list { display: grid; grid-template-columns: 1fr 1fr; column-gap: 20px; }
